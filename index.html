@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Solutions for Week 3 JavaScript Fundamentals practice questions." />
+    <title>Week 3 JavaScript Fundamentals - Solutions</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">Practice Set Solutions</p>
+        <h1>JavaScript Fundamentals</h1>
+        <p class="intro">Interactive answers for variables, functions, events, DOM manipulation, and basic arithmetic.</p>
+      </header>
+
+      <section class="solution-grid" aria-label="Practice question solutions">
+        <article class="card">
+          <span class="question-number">01</span>
+          <h2>Even or odd checker</h2>
+          <p>Enter an integer and the function will identify it.</p>
+          <label for="number-input">Number</label>
+          <div class="inline-control">
+            <input id="number-input" type="number" step="1" placeholder="e.g. 12" />
+            <button id="check-number" type="button">Check</button>
+          </div>
+          <p id="number-result" class="result" aria-live="polite">Enter a number to begin.</p>
+        </article>
+
+        <article class="card">
+          <span class="question-number">02</span>
+          <h2>Color-changing button</h2>
+          <p>Click the button to select a new color from the palette.</p>
+          <button id="color-button" class="color-button" type="button">Change my color</button>
+          <p id="color-result" class="result" aria-live="polite">Current color: blue</p>
+        </article>
+
+        <article class="card">
+          <span class="question-number">03</span>
+          <h2>Simple calculator</h2>
+          <p>Choose an operation, enter two numbers, then calculate.</p>
+          <div class="calculator" aria-label="Calculator">
+            <label for="first-number">First number</label>
+            <input id="first-number" type="number" inputmode="decimal" placeholder="10" />
+            <label for="operation">Operation</label>
+            <select id="operation">
+              <option value="+">Add (+)</option>
+              <option value="-">Subtract (-)</option>
+              <option value="*">Multiply (×)</option>
+              <option value="/">Divide (÷)</option>
+            </select>
+            <label for="second-number">Second number</label>
+            <input id="second-number" type="number" inputmode="decimal" placeholder="5" />
+            <button id="calculate" type="button">Calculate</button>
+          </div>
+          <p id="calculator-result" class="result" aria-live="polite">Your answer will appear here.</p>
+        </article>
+
+        <article class="card date-card">
+          <span class="question-number">04</span>
+          <h2>Today's date</h2>
+          <p>This date is generated dynamically when the page loads.</p>
+          <time id="today-date" class="today-date"></time>
+        </article>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
